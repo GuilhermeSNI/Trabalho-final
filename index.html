@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <title>Portfólio</title>
+</head>
+<body>
+
+    <header>
+        <h1>Guilherme Aráujo Dos Santos</h1>
+        <p>Tecnico de informatica| Estudante de Ciencias da Computação</p>
+    </header>
+      
+    <nav>
+        <ul>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#projetos">Projetos</a></li>
+            <li><a href="Profissional.html">Profissional</a></li>
+        </ul>
+    </nav>
+
+    <section id="sobre">
+        <h2>Sobre Mim</h2>
+        <img src="foto.jpg" alt="">
+        <p>
+           Sou um entusiasta da tecnologia, atualmente cursando o terceiro periodo de Ciências da Computação na Unifil. Minha jornada começou no Senai em um curso técnico, onde me especializei no desenvolvimento de sistemas, aprendendo HTML, CSS e MYSQL para bancos de dados, além de adquirir uma base em C++ e Java. Essa experiência técnica se complementou com minha participação no Hackathon Greentech, que aprimorou minha capacidade de trabalhar em equipe e buscar soluções inovadoras em ambientes desafiadores.
+           Sempre em busca de aprendizado contínuo, estou focado em aplicar meus conhecimentos em projetos que impulsionem a transformação digital e promovam soluções inovadoras. Motivado e comprometido, tenho a visão de transformar desafios em oportunidades e contribuir de forma positiva para o mundo da tecnologia.
+        </p>
+    </section>
+
+    <section id="projetos">
+        <h2>Projetos</h2>
+
+    
+        <div class="card">
+            <h3>Loja jogos</h3>
+            <p>Cadastro de produtos, clientes e pedidos utilizando banco de dados.</p>
+        </div>
+
+        <div class="card">
+            <h3>Jogo 2D</h3>
+            <p>Jogo desenvolvido na Godot com movimentação e combate de um personagem, onde busca o ensino e apredizagem das 13 ODS sustentaveis.</p>
+        </div>
+    </section>
+
+    <section id="contato">
+        <h2>Contato</h2>
+
+        <form>
+            <input type="text" placeholder="Nome" required>
+
+            <input type="email" placeholder="Email" required>
+
+            <textarea placeholder="Mensagem"></textarea>
+
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2026 - Guilherme Araujo Dos Santos</p>
+    </footer>
+<script>
+const formulario = document.querySelector("form");
+
+
+formulario.addEventListener("submit", function(evento) {
+    evento.preventDefault(); 
+    
+    
+    const nome = formulario.querySelector('input[type="text"]').value;
+
+    alert("Obrigado, " + nome + "! Mensagem enviada.");
+    
+    // Limpa o formulário
+    formulario.reset();
+});
+</script>
+</body>
+</html>

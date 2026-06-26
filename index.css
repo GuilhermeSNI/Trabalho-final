@@ -1,0 +1,119 @@
+
+
+body{
+    background:#e0dddd;
+    color:#333;
+}
+
+header{
+    background:#1e293b;
+    color:white;
+    text-align:center;
+    padding:40px;
+}
+
+header h1{
+    font-size:40px;
+    margin-bottom:10px;
+}
+.sobre-conteudo {
+    display: flex;
+    align-items: center; 
+    gap: 30px;           
+}
+
+img {
+    width: 20%;
+    height: auto;        
+    border-radius: 10px; 
+}
+
+
+.sobre-conteudo p {
+    flex: 1;
+    font-size: 18px;     
+    line-height: 1.6;    
+}
+
+nav{
+    background:#0f172a;
+    padding:15px;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    font-size: 30px;
+    justify-content:center;
+    gap:30px;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#38bdf8;
+}
+
+section{
+    width:80%;
+    margin:40px auto;
+}
+
+section h2{
+    margin-bottom:20px;
+    color:#1e293b;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    margin-bottom:20px;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+form{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+input,
+textarea{
+    width:97%;
+    padding:12px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+textarea{
+    height:120px;
+    resize:none;
+}
+
+button{
+    background:#1e293b;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#334155;
+}
+
+footer{
+    background:#1e293b;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
